@@ -1,0 +1,393 @@
+[
+    {
+        "medicine": "Adrenaline",
+        "dosages": [
+            "0.1 ml/kg = 10 micrograms/kgMAX 1 mg",
+            "10 micrograms/ml",
+            "20 micrograms/ml",
+            "300 micrograms/kg",
+            "320 micrograms/ml"
+        ],
+        "limits": [
+            "100 micrograms",
+            "1 mg in 50 ml total",
+            "0.3 ml/kg/hr =",
+            "0.1 - 1.5 micrograms/kg/min",
+            "mg in 50 ml total",
+            "1 ml/hr =",
+            "0.018 ml/kg/hr =",
+            "16 mg in 50 ml total"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Amiodarone",
+        "dosages": [],
+        "limits": [
+            "5 mg/kg over 3 minutes",
+            "MAX 300 mg - use dextrose flush"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Atracurium",
+        "dosages": [
+            "250 mg in 50 ml total",
+            "5 mg/ml",
+            "10 mg/ml"
+        ],
+        "limits": [
+            "0.1 ml/kg/hr =",
+            "0.5 - 1 mg/kg/hr",
+            "0.5 mg/kg/hr",
+            "250 mg in 25 ml",
+            "1 mg/kg/hr"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Atracurium/Rocuronium",
+        "dosages": [],
+        "limits": [
+            "(MAX 2 ml per course)"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Atropine",
+        "dosages": [
+            "600 micrograms/ml",
+            "(min 100 micrograms, MAx 600 micrograms)"
+        ],
+        "limits": [
+            "20 micrograms/kg"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Calcium Gluconate",
+        "dosages": [],
+        "limits": [
+            "0.5 ml/kg MAX 20 mI"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Dinoprostone",
+        "dosages": [
+            "300 micrograms in",
+            "6 micrograms/ml",
+            "50ml total Glu 5%"
+        ],
+        "limits": [
+            "5 - 100 nanograms/kg/min",
+            "10 nanograms/kg/min"
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Dobutamine",
+        "dosages": [
+            "3 mg/kg",
+            "15 mg/kg",
+            "12.5 mg/ml"
+        ],
+        "limits": [
+            "Dobutamine",
+            "mg in 50 ml total",
+            "2 ml/hr =",
+            "2 - 20 micrograms/kg/min",
+            "1 ml/hr =",
+            "0.024 ml/kg/hr ="
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Fentanyl",
+        "dosages": [
+            "10 micrograms/ml"
+        ],
+        "limits": [
+            "2 - 5 micrograms/kg"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Glucose",
+        "dosages": [],
+        "limits": [
+            "2 ml/kg"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Heparin",
+        "dosages": [
+            "50 units in 50 ml total"
+        ],
+        "limits": [
+            "0.5 - 2 ml/hr"
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Ketamine",
+        "dosages": [
+            "10 mg/ml",
+            "50 mg in 50 ml total",
+            "1 mg/ml"
+        ],
+        "limits": [
+            "Ketamine",
+            "1- 2 mg/kg",
+            "0.6 ml/kg/hr =",
+            "10 - 45 micrograms/kg/min",
+            "10 micrograms/kg/min"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Lorazepam",
+        "dosages": [],
+        "limits": [
+            "0.1mg/kg MAX4mg"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Mannitol",
+        "dosages": [],
+        "limits": [
+            "2.5 ml/kg (500 mg/kg) over 30 mins"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Metaraminol",
+        "dosages": [
+            "100 micrograms/ml"
+        ],
+        "limits": [
+            "10 micrograms/kg",
+            "Metaraminol",
+            "1 mg in 10ml total"
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Midazolam",
+        "dosages": [
+            "6 mg/kg",
+            "3 mg/kg"
+        ],
+        "limits": [
+            "1 ml/hr =",
+            "_mg in 50 ml total",
+            "120 micrograms/kg/hr",
+            "mg in 50 ml total",
+            "2 ml/hr ="
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Milrinone",
+        "dosages": [
+            "200 micrograms/ml",
+            "1 mg/ml"
+        ],
+        "limits": [
+            "0.09 ml/kg/hr =",
+            "10 mg in 50 ml total",
+            "0.3 - 0.75 micrograms/kg/min",
+            "0.3 micrograms/kg/min",
+            "50 mg in 50 ml",
+            "0.018 ml/kg/hr ="
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Morphine",
+        "dosages": [
+            "1 mg/kg",
+            "(max 50 mg)",
+            "50 mg in 50 ml total",
+            "1 mg/ml"
+        ],
+        "limits": [
+            "mg in 50 ml total",
+            "1 ml/hr =",
+            "20 - 40 micrograms/kg/hr",
+            "20 micrograms/kg/hr",
+            "0.02 ml/kg/hr ="
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Nacl",
+        "dosages": [
+            "(max 50 mg)",
+            "1 mg/ml",
+            "6 mg/kg",
+            "3 mg/kg",
+            "2 mg/ml",
+            "5 mg/ml",
+            "100 micrograms/ml",
+            "20 micrograms/ml",
+            "300 micrograms/kg",
+            "320 micrograms/ml",
+            "(MAX 250 mg in 50 ml)",
+            "15 mg/kg",
+            "200 micrograms/ml",
+            "400 milliunits/ml"
+        ],
+        "limits": [
+            "20 - 40 micrograms/kg/hr",
+            "20 micrograms/kg/hr",
+            "1 ml/hr =",
+            "120 micrograms/kg/hr",
+            "10 - 45 micrograms/kg/min",
+            "Ketamine",
+            "10 micrograms/kg/min",
+            "300 micrograms/kg/hr",
+            "0.5 - 1 mg/kg/hr",
+            "0.5 mg/kg/hr",
+            "0.1 ml/kg/hr =",
+            "0.5 - 2 ml/hr",
+            "MAX 20 micrograms",
+            "10ml total NaCl 0.9%",
+            "Metaraminol",
+            "1 mg in 10ml total",
+            "(0.1ml/kg)",
+            "1 mg in 50 ml total",
+            "0.3 ml/kg/hr =",
+            "0.1 - 1.5 micrograms/kg/min",
+            "0.1 micrograms/kg/min",
+            "2 - 20 micrograms/kg/min",
+            "2 micrograms/kg/min",
+            "5 micrograms/kg/min",
+            "0.3 - 0.75 micrograms/kg/min",
+            "0.3 micrograms/kg/min",
+            "0.15 - 2 milliunits/kg/min",
+            "0.1 milliunits/kg/min"
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Naloxone",
+        "dosages": [
+            "400 micrograms then 800 micrograms at 1 minute"
+        ],
+        "limits": [
+            "100 micrograms/kg (MAx 2 mg)"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Noradrenaline",
+        "dosages": [
+            "20 micrograms/ml",
+            "300 micrograms/kg",
+            "320 micrograms/ml"
+        ],
+        "limits": [
+            "1 mg in 50 ml total",
+            "0.3 ml/kg/hr =",
+            "0.02 - 1 micrograms/kg/min",
+            "1 ml/hr =",
+            "mg in 50 ml total",
+            "16 mg in 50 ml total",
+            "0.018 ml/kg/hr ="
+        ],
+        "page": 2
+    },
+    {
+        "medicine": "Paracetamol",
+        "dosages": [],
+        "limits": [
+            "15 mg/kg",
+            "15 mins"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Propofol",
+        "dosages": [
+            "1% = 10 mg/ml",
+            "10 mg/ml"
+        ],
+        "limits": [
+            "1- 4 mg/kg",
+            "0.1 ml/kg/hr=",
+            "500 mg in 50 ml",
+            "0.3 - 4 mg/kg/hr",
+            "1 mg/kg/hr"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Rocuronium",
+        "dosages": [
+            "10 mg/ml",
+            "50 mg in 25 ml total",
+            "2 mg/ml"
+        ],
+        "limits": [
+            "1 mg/kg",
+            "16 mg/kg",
+            "0.15 ml/kg/hr =",
+            "300 micrograms/kg/hr",
+            "0.03 ml/kg/hr =",
+            "250 mg in 25 ml"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Sodium Bicarbonate",
+        "dosages": [],
+        "limits": [
+            "1 ml/kg (1 mmol/kg)"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Sodium Chloride",
+        "dosages": [],
+        "limits": [
+            "3 - 5 ml/kg over 30 mins"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Sugammadex",
+        "dosages": [],
+        "limits": [
+            "16 mg/kg"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Thiopentone",
+        "dosages": [
+            "25 mg/ml"
+        ],
+        "limits": [
+            "1 - 5 mg/kg"
+        ],
+        "page": 1
+    },
+    {
+        "medicine": "Vasopressin",
+        "dosages": [
+            "200 milliunits/ml",
+            "400 milliunits/ml"
+        ],
+        "limits": [
+            "0.03 ml/kg/hr =",
+            "10 units in 50 ml total",
+            "0.15 - 2 milliunits/kg/min",
+            "20 units in 50 ml total",
+            "0.015 ml/kg/hr ="
+        ],
+        "page": 2
+    }
+]

@@ -1,0 +1,9 @@
+PyMuPDF
+paddlepaddle
+paddleocr
+numpy
+opencv-python
+spacy
+fastapi
+uvicorn
+python-multipart
